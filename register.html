@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/general.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/burger.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+  <link rel="icon" type="image/png" href="img/fav.png" />
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html">
+          <img src="logo1.svg" alt="site logo">
+        </a>
+      </div>
+      <ul class="menu">
+        <button id="toggle">Toogle</button>
+        <li><a class="menuItem" href="instruction.html">HJÆLP </a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>INDBERET</h1>
+    <section id="form-section">
+      <article id="form-info">
+        <h2>RED din bulldog i varmen!</h2>
+        <p>Udfyld denne form, for at hjælpe din bulldog NU. </p>
+      </article>
+      <form id="webform">
+        <fieldset>
+          <div class="form-group1">
+            <label for="f-text">Navn på din bulldog: <span class="required">*</span></label>
+            <input id="f-text" type="text" name="hundname" aria-describedby="fname-error" required />
+            <p class="error-message" id="fname-error">Please enter a value</p>
+          </div>
+          <div class="form-group2">
+            <label for="f-number">Alder: <span class="required">*</span></label>
+            <input id="f-number" type="number" name="alder" aria-describedby="fname-error" required />
+            <p class="error-message" id="fname-error">Please enter a value</p>
+          </div>
+
+
+        </fieldset>
+        <fieldset>
+          <div class="checkbox1">
+            <h2>Vælg din emergency: <span class="required">*</span></h2>
+            <label>
+              <input type="checkbox" id="check1" name="fare" value="Overophedning/Hedeslag">
+              Overophedning/Hedeslag
+            </label>
+            <label>
+              <input type="checkbox" id="check2" name="fare" value="Dehydrering">
+              Dehydrering
+            </label>
+            <label>
+              <input type="checkbox" id="check3" name="fare" value="Bevidstløshed/kollaps">
+              Bevidstløshed/kollaps
+            </label>
+            <label>
+              <input type="checkbox" id="check4" name="fare" value="Vejrtrækningsproblemer">
+              Vejrtrækningsproblemer
+            </label>
+
+          </div>
+        </fieldset>
+
+
+
+        <fieldset>
+          <div class="skrift1">
+            <h2>Vælg farven på din bulldogs tunge:</h2>
+            <p>Hvis farven på tungen er lilla/blå er dette et alvorligt faresignal!</p>
+          </div>
+          <label class="farve1" for="farve">Vælg farve:<span class="required">*</span></label>
+          <input id="farve" type="color" name="farve" value="#000000">
+        </fieldset>
+
+        <fieldset>
+          <label class="place" for="placering">Placering: <span class="required">*</span></label>
+          <input id="placering" type="text" name="placering" placeholder="Hvor er du?">
+          <p class="kontaktp">Tryk "SEND" og din indberetning bliver sendt til den nærmeste dyrelæge!</p>
+        </fieldset>
+
+
+        <fieldset>
+          <h2 class="h2_4">Dette skal du gøre nu!</h2>
+          <ul class="liste1">
+            <li>Flyt hunden til et køligt sted</li>
+            <li>Køl din hund ned - undgå is eller meget koldt vand, da det kan give hunden chok</li>
+            <li>Giv frisk køligt vand</li>
+            <li>Hold øje med vejrtrækning</li>
+          </ul>
+
+          <div class="form-group">
+            <label for="accept_terms"><span class="required">*</span>
+              <input type="checkbox" id="accept_terms" name="accept_terms" value="yes" aria-describedby="terms-error"
+                required />
+              Accept terms
+            </label>
+            <p class="error-message" id="terms-error">Please tick the box</p>
+          </div>
+        </fieldset>
+
+        <button id="submit_btn" type="submit">SEND</button>
+
+
+      </form>
+    </section>
+
+    <section class="output">
+
+      <h2>Opsamling (output)</h2>
+
+      <div>
+        <p>Navn på din bulldog: <span id="hundname_output"></span></p>
+        <p>Alder: <span id="alder_output"></span></p>
+        <p>Vælg din emergency: <span id="fare_output"></span></p>
+        <p>Tungens farve: <span id="farve_output"></span></p>
+        <p>Placering: <span id="placering_output"></span></p>
+        <p>Terms accepted: <span id="terms_output"></span></p>
+      </div>
+    </section>
+    <section id="form-summary">
+
+      <article>
+
+      </article>
+    </section>
+  </main>
+  <footer>
+    <nav class="some">
+      <p>Indberet nu, så din bulldog hurtigt kommer i bedring!</p>
+    </nav>
+
+  </footer>
+  <script src="js/burger.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/mode.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+:root {
+  /* Colours */
+  --color-bg: light-dark(#ad5548, #771717); /* page background /*
+
+  /* Header */
+  --color-head-bg: light-dark(#e3a9a1, #b8876f);
+
+  /* Logotype */
+  --color-logotype-bg: light-dark(#e3a9a1, #b8876f);
+  --color-text-logotype: #ffffff;
+  --font-logotype-size: 1rem;
+
+  /* Global menu */
+  --color-menu-bg: light-dark(#e3a9a1, #b8876f);
+  /* Links */
+  --color-link-bg: light-dark(#975858, #702929);
+  --color-link-hover: #fe0202; /* used */
+  --color-link-active: #99958f; /* used */
+  --border-radius-links: 100px;
+
+  /* Headlines og rubrik */
+  --font-h1-size: 1rem;
+  --font-sub1-size: 1rem;
+  --font-h2-size: 1rem;
+  --font-h3-size: 1rem;
+  --color-headline-bg: light-dark(#d57676, #702929);
+  --color-headline-text-page: #ffffff;
+
+  /* Tekst */
+  --color-text: #ffffff;
+  --color-text-inverted: #cdccc4;
+
+  /*  Marginer */
+  --margin-head-bottom: 5px;
+
+  /* Borders */
+  --border-radius: 5px;
+
+  /* Cards */
+  --color-card-bg: light-dark(#f19f89, #bb644c);
+  --color-cta-card-bg: #d5d2d0;
+  /* news-cards */
+  --color-news-bg: light-dark(#f6aa78, #d37c41);
+  --color-news-bg-inverted: light-dark(#d08864, #af562a);
+  --color-cta-newscard-bg: #787473;
+  --color-cta-newscard-bg-inverted: #7b7d83;
+
+  /* Fonts */
+  --font-family-sans: ui-sans-serif;
+  /* --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700; */
+
+  /* Text sizes */
+  --logotype-size: 1rem;
+  --headline1-size: 2rem;
+  --headline2-size: 1rem;
+  --headline3-size: 1rem;
+  --bodytext-size: 1rem;
+  --cta-text-size: 1rem;
+  --followup-text-size: 1rem;
+  --form-submit-size: 1rem;
+
+  /* Infographics */
+  --color-info-bg: light-dark(#f4cdc0, #b78a7c);
+  --color-infobox-1-bg: #cc8980;
+  --color-infobox-2-bg: #bf756c;
+}
+
+html {
+  color-scheme: dark;
+}
+
+html.light {
+  color-scheme: light;
+}
